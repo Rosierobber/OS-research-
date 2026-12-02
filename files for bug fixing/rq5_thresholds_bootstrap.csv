@@ -1,0 +1,31 @@
+model,category,op,P(thr=L1),P(thr=L2),P(thr=L3),P(thr=L4),P(thr=L5),P(not reached)
+llava,All,blur,0.0,0.075,0.285,0.492,0.143,0.005
+llava,All,jpeg,0.0,0.0,0.0,0.0,0.0,1.0
+llava,All,noise,0.0,0.0,0.0,0.0,0.0,1.0
+llava,Item Attribute Description,blur,0.0,0.0,0.0,0.0,0.0,1.0
+llava,Item Attribute Description,jpeg,0.647,0.0,0.0,0.0,0.0,0.351
+llava,Item Attribute Description,noise,0.0,0.0,0.0,0.0,0.0,0.999
+llava,Object Identification,blur,0.039,0.302,0.095,0.333,0.213,0.018
+llava,Object Identification,jpeg,0.06,0.017,0.0,0.002,0.014,0.907
+llava,Object Identification,noise,0.024,0.116,0.005,0.032,0.022,0.801
+llava,Text/Label Reading,blur,0.001,0.754,0.169,0.076,0.0,0.0
+llava,Text/Label Reading,jpeg,0.0,0.0,0.0,0.013,0.008,0.979
+llava,Text/Label Reading,noise,0.012,0.002,0.01,0.006,0.042,0.928
+llava,Uncategorized,blur,0.0,0.0,0.07,0.001,0.07,0.859
+llava,Uncategorized,jpeg,0.0,0.0,0.0,0.0,0.0,1.0
+llava,Uncategorized,noise,0.0,0.0,0.0,0.0,0.001,0.999
+qwen,All,blur,0.0,0.001,0.109,0.206,0.399,0.285
+qwen,All,jpeg,0.0,0.0,0.0,0.0,0.0,1.0
+qwen,All,noise,0.0,0.0,0.002,0.002,0.042,0.954
+qwen,Item Attribute Description,blur,0.0,0.0,0.0,0.0,0.0,1.0
+qwen,Item Attribute Description,jpeg,0.756,0.0,0.0,0.0,0.0,0.244
+qwen,Item Attribute Description,noise,0.0,0.0,0.0,0.0,0.0,1.0
+qwen,Object Identification,blur,0.187,0.33,0.028,0.116,0.018,0.321
+qwen,Object Identification,jpeg,0.036,0.008,0.0,0.0,0.008,0.948
+qwen,Object Identification,noise,0.002,0.011,0.157,0.034,0.356,0.44
+qwen,Text/Label Reading,blur,0.0,0.008,0.379,0.24,0.35,0.023
+qwen,Text/Label Reading,jpeg,0.0,0.0,0.0,0.004,0.013,0.983
+qwen,Text/Label Reading,noise,0.008,0.005,0.087,0.0,0.12,0.78
+qwen,Uncategorized,blur,0.008,0.001,0.152,0.039,0.114,0.686
+qwen,Uncategorized,jpeg,0.0,0.0,0.006,0.013,0.0,0.981
+qwen,Uncategorized,noise,0.001,0.01,0.002,0.007,0.006,0.974

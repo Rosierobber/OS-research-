@@ -1,0 +1,225 @@
+model,category,cond,acc_mean
+llava,Item Attribute Description,blur_L1,0.6666666666666666
+llava,Item Attribute Description,blur_L2,0.6666666666666666
+llava,Item Attribute Description,blur_L2>jpeg_L2,0.5
+llava,Item Attribute Description,blur_L2>noise_L2,0.6666666666666666
+llava,Item Attribute Description,blur_L3,0.6666666666666666
+llava,Item Attribute Description,blur_L3>jpeg_L3,0.5
+llava,Item Attribute Description,blur_L3>noise_L3,0.6666666666666666
+llava,Item Attribute Description,blur_L4,0.6666666666666666
+llava,Item Attribute Description,blur_L5,0.6666666666666666
+llava,Item Attribute Description,clean,0.6666666666666666
+llava,Item Attribute Description,jpeg_L1,0.5
+llava,Item Attribute Description,jpeg_L2,0.5
+llava,Item Attribute Description,jpeg_L2>blur_L2,0.5
+llava,Item Attribute Description,jpeg_L2>noise_L2,0.5
+llava,Item Attribute Description,jpeg_L3,0.5
+llava,Item Attribute Description,jpeg_L3>blur_L3,0.5
+llava,Item Attribute Description,jpeg_L3>noise_L3,0.5
+llava,Item Attribute Description,jpeg_L4,0.5499999999999999
+llava,Item Attribute Description,jpeg_L5,0.5
+llava,Item Attribute Description,noise_L1,0.6666666666666666
+llava,Item Attribute Description,noise_L2,0.6666666666666666
+llava,Item Attribute Description,noise_L2>blur_L2,0.6666666666666666
+llava,Item Attribute Description,noise_L2>jpeg_L2,0.5
+llava,Item Attribute Description,noise_L3,0.6666666666666666
+llava,Item Attribute Description,noise_L3>blur_L3,0.6666666666666666
+llava,Item Attribute Description,noise_L3>jpeg_L3,0.5
+llava,Item Attribute Description,noise_L4,0.6666666666666666
+llava,Item Attribute Description,noise_L5,0.6666666666666666
+llava,Object Identification,blur_L1,0.39827586206896554
+llava,Object Identification,blur_L2,0.3568965517241379
+llava,Object Identification,blur_L2>jpeg_L2,0.3396551724137931
+llava,Object Identification,blur_L2>noise_L2,0.3017241379310345
+llava,Object Identification,blur_L3,0.3603448275862069
+llava,Object Identification,blur_L3>jpeg_L3,0.31551724137931036
+llava,Object Identification,blur_L3>noise_L3,0.3568965517241379
+llava,Object Identification,blur_L4,0.31896551724137934
+llava,Object Identification,blur_L5,0.2655172413793104
+llava,Object Identification,clean,0.42758620689655175
+llava,Object Identification,jpeg_L1,0.40689655172413797
+llava,Object Identification,jpeg_L2,0.4017241379310345
+llava,Object Identification,jpeg_L2>blur_L2,0.32241379310344825
+llava,Object Identification,jpeg_L2>noise_L2,0.38448275862068965
+llava,Object Identification,jpeg_L3,0.4224137931034483
+llava,Object Identification,jpeg_L3>blur_L3,0.3258620689655172
+llava,Object Identification,jpeg_L3>noise_L3,0.3551724137931035
+llava,Object Identification,jpeg_L4,0.42068965517241375
+llava,Object Identification,jpeg_L5,0.4189655172413793
+llava,Object Identification,noise_L1,0.40689655172413797
+llava,Object Identification,noise_L2,0.38275862068965516
+llava,Object Identification,noise_L2>blur_L2,0.35000000000000003
+llava,Object Identification,noise_L2>jpeg_L2,0.3706896551724138
+llava,Object Identification,noise_L3,0.41206896551724137
+llava,Object Identification,noise_L3>blur_L3,0.30862068965517236
+llava,Object Identification,noise_L3>jpeg_L3,0.3603448275862069
+llava,Object Identification,noise_L4,0.4017241379310345
+llava,Object Identification,noise_L5,0.41206896551724137
+llava,Text/Label Reading,blur_L1,0.4271428571428571
+llava,Text/Label Reading,blur_L2,0.32
+llava,Text/Label Reading,blur_L2>jpeg_L2,0.29000000000000004
+llava,Text/Label Reading,blur_L2>noise_L2,0.29285714285714287
+llava,Text/Label Reading,blur_L3,0.28857142857142853
+llava,Text/Label Reading,blur_L3>jpeg_L3,0.28857142857142853
+llava,Text/Label Reading,blur_L3>noise_L3,0.17857142857142858
+llava,Text/Label Reading,blur_L4,0.20714285714285716
+llava,Text/Label Reading,blur_L5,0.1757142857142857
+llava,Text/Label Reading,clean,0.4328571428571429
+llava,Text/Label Reading,jpeg_L1,0.43714285714285717
+llava,Text/Label Reading,jpeg_L2,0.4642857142857143
+llava,Text/Label Reading,jpeg_L2>blur_L2,0.2785714285714286
+llava,Text/Label Reading,jpeg_L2>noise_L2,0.47
+llava,Text/Label Reading,jpeg_L3,0.4228571428571429
+llava,Text/Label Reading,jpeg_L3>blur_L3,0.26999999999999996
+llava,Text/Label Reading,jpeg_L3>noise_L3,0.44857142857142857
+llava,Text/Label Reading,jpeg_L4,0.4128571428571428
+llava,Text/Label Reading,jpeg_L5,0.42
+llava,Text/Label Reading,noise_L1,0.42
+llava,Text/Label Reading,noise_L2,0.4342857142857143
+llava,Text/Label Reading,noise_L2>blur_L2,0.2857142857142857
+llava,Text/Label Reading,noise_L2>jpeg_L2,0.46571428571428575
+llava,Text/Label Reading,noise_L3,0.45
+llava,Text/Label Reading,noise_L3>blur_L3,0.30142857142857143
+llava,Text/Label Reading,noise_L3>jpeg_L3,0.39714285714285713
+llava,Text/Label Reading,noise_L4,0.4342857142857143
+llava,Text/Label Reading,noise_L5,0.41571428571428576
+llava,Uncategorized,blur_L1,0.4230769230769231
+llava,Uncategorized,blur_L2,0.41692307692307695
+llava,Uncategorized,blur_L2>jpeg_L2,0.4107692307692308
+llava,Uncategorized,blur_L2>noise_L2,0.3784615384615384
+llava,Uncategorized,blur_L3,0.38769230769230767
+llava,Uncategorized,blur_L3>jpeg_L3,0.40307692307692305
+llava,Uncategorized,blur_L3>noise_L3,0.42153846153846153
+llava,Uncategorized,blur_L4,0.4123076923076923
+llava,Uncategorized,blur_L5,0.38307692307692304
+llava,Uncategorized,clean,0.4138461538461538
+llava,Uncategorized,jpeg_L1,0.42153846153846153
+llava,Uncategorized,jpeg_L2,0.42
+llava,Uncategorized,jpeg_L2>blur_L2,0.42461538461538456
+llava,Uncategorized,jpeg_L2>noise_L2,0.4430769230769231
+llava,Uncategorized,jpeg_L3,0.43538461538461537
+llava,Uncategorized,jpeg_L3>blur_L3,0.40307692307692305
+llava,Uncategorized,jpeg_L3>noise_L3,0.41846153846153844
+llava,Uncategorized,jpeg_L4,0.4292307692307692
+llava,Uncategorized,jpeg_L5,0.44
+llava,Uncategorized,noise_L1,0.4
+llava,Uncategorized,noise_L2,0.45692307692307693
+llava,Uncategorized,noise_L2>blur_L2,0.4153846153846154
+llava,Uncategorized,noise_L2>jpeg_L2,0.4430769230769231
+llava,Uncategorized,noise_L3,0.4292307692307692
+llava,Uncategorized,noise_L3>blur_L3,0.3938461538461538
+llava,Uncategorized,noise_L3>jpeg_L3,0.4338461538461538
+llava,Uncategorized,noise_L4,0.45692307692307693
+llava,Uncategorized,noise_L5,0.43538461538461537
+qwen,Item Attribute Description,blur_L1,0.7666666666666666
+qwen,Item Attribute Description,blur_L2,0.7666666666666666
+qwen,Item Attribute Description,blur_L2>jpeg_L2,0.5
+qwen,Item Attribute Description,blur_L2>noise_L2,0.7666666666666666
+qwen,Item Attribute Description,blur_L3,0.7666666666666666
+qwen,Item Attribute Description,blur_L3>jpeg_L3,0.5
+qwen,Item Attribute Description,blur_L3>noise_L3,0.7666666666666666
+qwen,Item Attribute Description,blur_L4,0.7666666666666666
+qwen,Item Attribute Description,blur_L5,0.7666666666666666
+qwen,Item Attribute Description,clean,0.7666666666666666
+qwen,Item Attribute Description,jpeg_L1,0.5
+qwen,Item Attribute Description,jpeg_L2,0.5
+qwen,Item Attribute Description,jpeg_L2>blur_L2,0.5
+qwen,Item Attribute Description,jpeg_L2>noise_L2,0.5
+qwen,Item Attribute Description,jpeg_L3,0.5
+qwen,Item Attribute Description,jpeg_L3>blur_L3,0.5
+qwen,Item Attribute Description,jpeg_L3>noise_L3,0.5
+qwen,Item Attribute Description,jpeg_L4,0.5
+qwen,Item Attribute Description,jpeg_L5,0.5
+qwen,Item Attribute Description,noise_L1,0.7666666666666666
+qwen,Item Attribute Description,noise_L2,0.7666666666666666
+qwen,Item Attribute Description,noise_L2>blur_L2,0.7666666666666666
+qwen,Item Attribute Description,noise_L2>jpeg_L2,0.5
+qwen,Item Attribute Description,noise_L3,0.7666666666666666
+qwen,Item Attribute Description,noise_L3>blur_L3,0.7666666666666666
+qwen,Item Attribute Description,noise_L3>jpeg_L3,0.5
+qwen,Item Attribute Description,noise_L4,0.7666666666666666
+qwen,Item Attribute Description,noise_L5,0.7666666666666666
+qwen,Object Identification,blur_L1,0.34310344827586203
+qwen,Object Identification,blur_L2,0.31551724137931036
+qwen,Object Identification,blur_L2>jpeg_L2,0.33448275862068966
+qwen,Object Identification,blur_L2>noise_L2,0.3551724137931035
+qwen,Object Identification,blur_L3,0.34655172413793106
+qwen,Object Identification,blur_L3>jpeg_L3,0.3258620689655172
+qwen,Object Identification,blur_L3>noise_L3,0.27413793103448275
+qwen,Object Identification,blur_L4,0.30689655172413793
+qwen,Object Identification,blur_L5,0.33620689655172414
+qwen,Object Identification,clean,0.3879310344827586
+qwen,Object Identification,jpeg_L1,0.3793103448275862
+qwen,Object Identification,jpeg_L2,0.38620689655172413
+qwen,Object Identification,jpeg_L2>blur_L2,0.3258620689655172
+qwen,Object Identification,jpeg_L2>noise_L2,0.38275862068965516
+qwen,Object Identification,jpeg_L3,0.44137931034482764
+qwen,Object Identification,jpeg_L3>blur_L3,0.3396551724137931
+qwen,Object Identification,jpeg_L3>noise_L3,0.3275862068965517
+qwen,Object Identification,jpeg_L4,0.4362068965517242
+qwen,Object Identification,jpeg_L5,0.39827586206896554
+qwen,Object Identification,noise_L1,0.40689655172413797
+qwen,Object Identification,noise_L2,0.4017241379310345
+qwen,Object Identification,noise_L2>blur_L2,0.3258620689655172
+qwen,Object Identification,noise_L2>jpeg_L2,0.38448275862068965
+qwen,Object Identification,noise_L3,0.3551724137931035
+qwen,Object Identification,noise_L3>blur_L3,0.2948275862068966
+qwen,Object Identification,noise_L3>jpeg_L3,0.3413793103448276
+qwen,Object Identification,noise_L4,0.3620689655172414
+qwen,Object Identification,noise_L5,0.30517241379310345
+qwen,Text/Label Reading,blur_L1,0.5628571428571428
+qwen,Text/Label Reading,blur_L2,0.5471428571428572
+qwen,Text/Label Reading,blur_L2>jpeg_L2,0.5157142857142857
+qwen,Text/Label Reading,blur_L2>noise_L2,0.41571428571428576
+qwen,Text/Label Reading,blur_L3,0.4685714285714285
+qwen,Text/Label Reading,blur_L3>jpeg_L3,0.45285714285714285
+qwen,Text/Label Reading,blur_L3>noise_L3,0.41571428571428576
+qwen,Text/Label Reading,blur_L4,0.4471428571428572
+qwen,Text/Label Reading,blur_L5,0.3514285714285714
+qwen,Text/Label Reading,clean,0.5685714285714285
+qwen,Text/Label Reading,jpeg_L1,0.5457142857142857
+qwen,Text/Label Reading,jpeg_L2,0.5828571428571429
+qwen,Text/Label Reading,jpeg_L2>blur_L2,0.5357142857142857
+qwen,Text/Label Reading,jpeg_L2>noise_L2,0.5157142857142857
+qwen,Text/Label Reading,jpeg_L3,0.5685714285714285
+qwen,Text/Label Reading,jpeg_L3>blur_L3,0.46
+qwen,Text/Label Reading,jpeg_L3>noise_L3,0.5228571428571429
+qwen,Text/Label Reading,jpeg_L4,0.55
+qwen,Text/Label Reading,jpeg_L5,0.5328571428571428
+qwen,Text/Label Reading,noise_L1,0.5414285714285714
+qwen,Text/Label Reading,noise_L2,0.5328571428571428
+qwen,Text/Label Reading,noise_L2>blur_L2,0.5285714285714286
+qwen,Text/Label Reading,noise_L2>jpeg_L2,0.5157142857142857
+qwen,Text/Label Reading,noise_L3,0.5014285714285714
+qwen,Text/Label Reading,noise_L3>blur_L3,0.5142857142857142
+qwen,Text/Label Reading,noise_L3>jpeg_L3,0.5414285714285714
+qwen,Text/Label Reading,noise_L4,0.5414285714285714
+qwen,Text/Label Reading,noise_L5,0.48428571428571426
+qwen,Uncategorized,blur_L1,0.5
+qwen,Uncategorized,blur_L2,0.5184615384615385
+qwen,Uncategorized,blur_L2>jpeg_L2,0.5307692307692308
+qwen,Uncategorized,blur_L2>noise_L2,0.47384615384615386
+qwen,Uncategorized,blur_L3,0.4584615384615385
+qwen,Uncategorized,blur_L3>jpeg_L3,0.48
+qwen,Uncategorized,blur_L3>noise_L3,0.40923076923076923
+qwen,Uncategorized,blur_L4,0.46923076923076923
+qwen,Uncategorized,blur_L5,0.4523076923076923
+qwen,Uncategorized,clean,0.5338461538461539
+qwen,Uncategorized,jpeg_L1,0.5246153846153846
+qwen,Uncategorized,jpeg_L2,0.5138461538461538
+qwen,Uncategorized,jpeg_L2>blur_L2,0.5153846153846153
+qwen,Uncategorized,jpeg_L2>noise_L2,0.46153846153846156
+qwen,Uncategorized,jpeg_L3,0.4953846153846154
+qwen,Uncategorized,jpeg_L3>blur_L3,0.45692307692307693
+qwen,Uncategorized,jpeg_L3>noise_L3,0.48615384615384616
+qwen,Uncategorized,jpeg_L4,0.4876923076923077
+qwen,Uncategorized,jpeg_L5,0.5092307692307693
+qwen,Uncategorized,noise_L1,0.5
+qwen,Uncategorized,noise_L2,0.4953846153846154
+qwen,Uncategorized,noise_L2>blur_L2,0.536923076923077
+qwen,Uncategorized,noise_L2>jpeg_L2,0.48923076923076925
+qwen,Uncategorized,noise_L3,0.5107692307692309
+qwen,Uncategorized,noise_L3>blur_L3,0.4723076923076923
+qwen,Uncategorized,noise_L3>jpeg_L3,0.5015384615384616
+qwen,Uncategorized,noise_L4,0.49692307692307686
+qwen,Uncategorized,noise_L5,0.5
